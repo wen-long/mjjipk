@@ -18,23 +18,16 @@
 43.229.39.0 43.229.39.255 {736438016 736438271 {日本  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 45.192.223.0 45.192.224.255 {767614720 767615231 {中国–香港 LARUS} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 64.205.115.0 64.205.115.255 {1087206144 1087206399 {美国–加利福尼亚州  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+69.195.183.128 69.195.183.129 {1170454400 1170454401 {美国  CZ88.NET} {US United States of America Minnesota Minneapolis} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 87.232.80.0 87.232.80.255 {1474842624 1474842879 {爱尔兰  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-90.96.187.192 90.96.187.192 {1516288960 1516288960 {法国  CZ88.NET} {US United States of America Indiana Marion} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+90.96.187.192 90.96.187.192 {1516288960 1516288960 {法国  CZ88.NET} {US United States of America Minnesota Minneapolis} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 94.118.42.0 94.118.42.255 {1584802304 1584802559 {英国  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 103.22.203.0 103.22.203.255 {1729547008 1729547263 {中国–香港 CloudFlare节点} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+103.41.125.0 103.41.125.255 {1730772224 1730772479 {中国–香港 ITACE网络} {CN China Beijing Beijing} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 103.50.96.0 103.50.97.255 {1731354624 1731355135 {亚太地区  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 103.54.128.0 103.54.129.255 {1731624960 1731625471 {亚太地区  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 103.135.208.0 103.135.209.255 {1736953856 1736954367 {亚太地区  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-103.204.13.0 103.204.13.0 {1741425920 1741425920 {亚太地区  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-103.204.13.2 103.204.13.3 {1741425922 1741425923 {亚太地区  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-103.204.13.5 103.204.13.5 {1741425925 1741425925 {亚太地区  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-103.204.13.7 103.204.13.7 {1741425927 1741425927 {亚太地区  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-103.204.13.9 103.204.13.11 {1741425929 1741425931 {亚太地区  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-103.204.13.14 103.204.13.15 {1741425934 1741425935 {亚太地区  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-103.204.13.40 103.204.13.40 {1741425960 1741425960 {亚太地区  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-103.204.13.42 103.204.13.43 {1741425962 1741425963 {亚太地区  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-103.204.13.48 103.204.13.51 {1741425968 1741425971 {亚太地区  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-103.204.13.55 103.204.13.55 {1741425975 1741425975 {亚太地区  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+103.204.13.0 103.204.13.0 {1741425920 1741425920 {亚太地区  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.10.116 104.28.10.157 {1746668148 1746668189 {美国  CZ88.NET} {IN India Delhi New Delhi} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.43.56 104.28.43.63 {1746676536 1746676543 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.66.129 104.28.66.136 {1746682497 1746682504 {美国  CZ88.NET} {IN India Maharashtra Mumbai} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
@@ -46,7 +39,6 @@
 104.28.120.131 104.28.120.138 {1746696323 1746696330 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.136.161 104.28.136.167 {1746700449 1746700455 {美国  CZ88.NET} {US United States of America Tennessee South Fulton} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.137.168 104.28.137.168 {1746700712 1746700712 {美国  CZ88.NET} {US United States of America Virginia Reston} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.28.139.160 104.28.139.160 {1746701216 1746701216 {美国  CZ88.NET} {IN India Maharashtra Santa Cruz} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.141.23 104.28.141.34 {1746701591 1746701602 {美国  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.142.82 104.28.142.82 {1746701906 1746701906 {美国  CZ88.NET} {DE Germany Hessen Dreieich} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.143.31 104.28.143.32 {1746702111 1746702112 {美国  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
@@ -55,13 +47,14 @@
 104.28.143.217 104.28.143.218 {1746702297 1746702298 {美国  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.143.225 104.28.143.225 {1746702305 1746702305 {美国  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.148.205 104.28.148.233 {1746703565 1746703593 {美国  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.28.149.193 104.28.149.202 {1746703809 1746703818 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.28.150.49 104.28.150.56 {1746703921 1746703928 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.28.150.133 104.28.150.134 {1746704005 1746704006 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.28.150.176 104.28.150.177 {1746704048 1746704049 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.28.149.193 104.28.149.202 {1746703809 1746703818 {美国  CZ88.NET} {JP Japan Chiba Narita} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.28.150.49 104.28.150.56 {1746703921 1746703928 {美国  CZ88.NET} {US United States of America Virginia Reston} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.28.150.133 104.28.150.134 {1746704005 1746704006 {美国  CZ88.NET} {US United States of America Virginia Reston} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.28.150.176 104.28.150.177 {1746704048 1746704049 {美国  CZ88.NET} {US United States of America Virginia Reston} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.151.234 104.28.151.235 {1746704362 1746704363 {美国  CZ88.NET} {US United States of America Virginia Reston} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.28.156.205 104.28.156.233 {1746705613 1746705641 {美国  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.28.157.193 104.28.157.202 {1746705857 1746705866 {美国  CZ88.NET} {JP Japan Chiba Narita} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.28.156.209 104.28.156.226 {1746705617 1746705634 {美国  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.28.156.230 104.28.156.233 {1746705638 1746705641 {美国  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.28.157.194 104.28.157.202 {1746705858 1746705866 {美国  CZ88.NET} {JP Japan Chiba Narita} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.158.49 104.28.158.56 {1746705969 1746705976 {美国  CZ88.NET} {US United States of America Virginia Reston} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.158.133 104.28.158.134 {1746706053 1746706054 {美国  CZ88.NET} {US United States of America Virginia Reston} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.158.176 104.28.158.177 {1746706096 1746706097 {美国  CZ88.NET} {US United States of America Virginia Reston} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
@@ -76,14 +69,15 @@
 104.28.163.94 104.28.163.95 {1746707294 1746707295 {美国  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.163.102 104.28.163.102 {1746707302 1746707302 {美国  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.166.47 104.28.166.53 {1746708015 1746708021 {美国  CZ88.NET} {US United States of America Virginia Reston} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.28.167.53 104.28.167.53 {1746708277 1746708277 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.28.183.20 104.28.183.27 {1746712340 1746712347 {美国  CZ88.NET} {FR France Normandie Rouen} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.28.210.255 104.28.210.255 {1746719487 1746719487 {美国  CZ88.NET} {FR France Bretagne Rennes} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.28.167.53 104.28.167.53 {1746708277 1746708277 {美国  CZ88.NET} {US United States of America Virginia Reston} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.28.183.20 104.28.183.27 {1746712340 1746712347 {美国  CZ88.NET} {NL Netherlands (Kingdom of the) Zuid-Holland The Hague} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.215.67 104.28.215.74 {1746720579 1746720586 {美国  CZ88.NET} {LU Luxembourg Luxembourg Luxembourg} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.28.247.67 104.28.247.74 {1746728771 1746728778 {美国  CZ88.NET} {LU Luxembourg Luxembourg Luxembourg} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.29.132.0 104.29.132.127 {1746764800 1746764927 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.29.136.157 104.29.136.157 {1746765981 1746765981 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.29.136.159 104.29.136.167 {1746765983 1746765991 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.29.132.5 104.29.132.13 {1746764805 1746764813 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.29.132.16 104.29.132.76 {1746764816 1746764876 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.29.132.78 104.29.132.81 {1746764878 1746764881 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.29.132.83 104.29.132.119 {1746764883 1746764919 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.29.136.156 104.29.136.167 {1746765980 1746765991 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.29.138.103 104.29.138.158 {1746766439 1746766494 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.29.146.72 104.29.146.72 {1746768456 1746768456 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.29.146.86 104.29.146.86 {1746768470 1746768470 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
@@ -95,8 +89,8 @@
 104.29.157.218 104.29.157.234 {1746771418 1746771434 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.29.158.23 104.29.158.23 {1746771479 1746771479 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.29.203.191 104.29.203.194 {1746783167 1746783170 {美国  CZ88.NET} {GB United Kingdom of Great Britain and Northern Ireland England Reading} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.30.132.11 104.30.132.11 {1746830347 1746830347 {美国  CZ88.NET} {GB United Kingdom of Great Britain and Northern Ireland England Hounslow} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.30.132.199 104.30.132.199 {1746830535 1746830535 {美国  CZ88.NET} {GB United Kingdom of Great Britain and Northern Ireland England Hounslow} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.30.132.11 104.30.132.11 {1746830347 1746830347 {美国  CZ88.NET} {US United States of America Virginia Reston} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.30.132.199 104.30.132.199 {1746830535 1746830535 {美国  CZ88.NET} {US United States of America Virginia Reston} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.133.15 104.30.133.15 {1746830607 1746830607 {美国  CZ88.NET} {US United States of America New York New York City} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.133.65 104.30.133.65 {1746830657 1746830657 {美国  CZ88.NET} {US United States of America New York New York City} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.133.99 104.30.133.99 {1746830691 1746830691 {美国  CZ88.NET} {US United States of America New York New York City} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
@@ -133,7 +127,6 @@
 104.30.164.10 104.30.164.10 {1746838538 1746838538 {美国  CZ88.NET} {GB United Kingdom of Great Britain and Northern Ireland England Hounslow} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.164.51 104.30.164.51 {1746838579 1746838579 {美国  CZ88.NET} {GB United Kingdom of Great Britain and Northern Ireland England Hounslow} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.164.252 104.30.164.252 {1746838780 1746838780 {美国  CZ88.NET} {GB United Kingdom of Great Britain and Northern Ireland England Hounslow} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.30.165.40 104.30.165.40 {1746838824 1746838824 {美国  CZ88.NET} {US United States of America California East Los Angeles} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.165.46 104.30.165.46 {1746838830 1746838830 {美国  CZ88.NET} {US United States of America California East Los Angeles} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.165.76 104.30.165.76 {1746838860 1746838860 {美国  CZ88.NET} {US United States of America California East Los Angeles} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.165.147 104.30.165.147 {1746838931 1746838931 {美国  CZ88.NET} {US United States of America California East Los Angeles} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
@@ -141,10 +134,10 @@
 104.30.165.254 104.30.165.254 {1746839038 1746839038 {美国  CZ88.NET} {US United States of America California East Los Angeles} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.166.90 104.30.166.90 {1746839130 1746839130 {美国  CZ88.NET} {US United States of America California East Los Angeles} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.166.248 104.30.166.248 {1746839288 1746839288 {美国  CZ88.NET} {US United States of America California East Los Angeles} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.30.167.117 104.30.167.117 {1746839413 1746839413 {美国  CZ88.NET} {US United States of America California San Jose} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.30.167.208 104.30.167.209 {1746839504 1746839505 {美国  CZ88.NET} {US United States of America California San Jose} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.30.167.226 104.30.167.226 {1746839522 1746839522 {美国  CZ88.NET} {US United States of America California San Jose} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.30.167.253 104.30.167.253 {1746839549 1746839549 {美国  CZ88.NET} {US United States of America California San Jose} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.30.167.117 104.30.167.117 {1746839413 1746839413 {美国  CZ88.NET} {US United States of America Washington Kent} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.30.167.208 104.30.167.209 {1746839504 1746839505 {美国  CZ88.NET} {US United States of America Washington Kent} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.30.167.226 104.30.167.226 {1746839522 1746839522 {美国  CZ88.NET} {US United States of America Washington Kent} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.30.167.253 104.30.167.253 {1746839549 1746839549 {美国  CZ88.NET} {US United States of America Washington Kent} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.168.74 104.30.168.74 {1746839626 1746839626 {美国  CZ88.NET} {JP Japan Chiba Narita} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.168.115 104.30.168.115 {1746839667 1746839667 {美国  CZ88.NET} {JP Japan Chiba Narita} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.168.172 104.30.168.172 {1746839724 1746839724 {美国  CZ88.NET} {JP Japan Chiba Narita} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
@@ -177,17 +170,18 @@
 104.30.181.129 104.30.181.129 {1746843009 1746843009 {美国  CZ88.NET} {JP Japan Chiba Narita} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.181.169 104.30.181.169 {1746843049 1746843049 {美国  CZ88.NET} {JP Japan Chiba Narita} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.30.181.245 104.30.181.245 {1746843125 1746843125 {美国  CZ88.NET} {JP Japan Chiba Narita} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.30.182.35 104.30.182.35 {1746843171 1746843171 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-104.30.182.76 104.30.182.76 {1746843212 1746843212 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.30.182.35 104.30.182.35 {1746843171 1746843171 {美国  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.30.182.76 104.30.182.76 {1746843212 1746843212 {美国  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 104.31.4.131 104.31.4.131 {1746863235 1746863235 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+104.31.4.133 104.31.4.133 {1746863237 1746863237 {美国  CZ88.NET} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 123.108.75.107 123.108.75.107 {2070694763 2070694763 {澳大利亚  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 123.108.75.204 123.108.75.204 {2070694860 2070694860 {澳大利亚  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-140.233.161.0 140.233.161.255 {2364121344 2364121599 {美国 明德大学} {GB United Kingdom of Great Britain and Northern Ireland Scotland Livingston} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+140.233.161.0 140.233.161.255 {2364121344 2364121599 {美国 明德大学} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 141.101.110.0 141.101.110.255 {2372234752 2372235007 {哥伦比亚 CloudFlare节点} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 144.124.208.0 144.124.209.255 {2424098816 2424099327 {英国 威尔士阿伯斯威大学} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 156.224.73.0 156.224.73.255 {2631944448 2631944703 {南非  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 156.234.250.0 156.234.250.255 {2632645120 2632645375 {美国–加利福尼亚州–洛杉矶–洛杉矶 Cloudinnovation数据中心} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-156.246.69.0 156.246.70.255 {2633385216 2633385727 {美国–乔治亚州–特纳–阿什伯恩 LARUS} {KR Korea (the Republic of) Seoul-teukbyeolsi Seoul} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+156.246.69.0 156.246.70.255 {2633385216 2633385727 {美国–乔治亚州–特纳–阿什伯恩 LARUS} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 162.158.113.0 162.158.114.255 {2728292608 2728293119 {德国–柏林州–柏林 CloudFlare节点} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 162.158.176.0 162.158.176.255 {2728308736 2728308991 {中国–香港 CloudFlare节点} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 162.158.178.0 162.158.179.255 {2728309248 2728309759 {中国–香港 CloudFlare节点} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
@@ -203,10 +197,11 @@
 172.70.32.0 172.70.32.255 {2890276864 2890277119 {美国 CloudFlare节点} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 172.70.36.0 172.70.36.255 {2890277888 2890278143 {美国 CloudFlare节点} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 172.70.40.0 172.70.40.255 {2890278912 2890279167 {美国 CloudFlare节点} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-172.70.202.0 172.70.202.255 {2890320384 2890320639 {美国 CloudFlare节点} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 172.71.209.0 172.71.211.255 {2890387712 2890388479 {美国 CloudFlare节点} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 172.71.213.0 172.71.215.255 {2890388736 2890389503 {美国 CloudFlare节点} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 172.71.217.0 172.71.219.255 {2890389760 2890390527 {美国 CloudFlare节点} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
 199.27.135.184 199.27.135.187 {3340470200 3340470203 {美国 CloudFlare节点} {US United States of America California San Francisco} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-206.206.104.0 206.206.104.255 {3469633536 3469633791 {中国–香港 IPXO} {US United States of America Nevada Las Vegas} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
-222.167.32.0 222.167.35.255 {3735494656 3735495679 {中国–香港  CZ88.NET} {DE Germany Hessen Frankfurt am Main} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+201.15.212.0 201.15.212.255 {3373257728 3373257983 {巴西–圣保罗州–圣保罗  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+204.62.121.0 204.62.122.255 {3426646272 3426646783 {美国  CZ88.NET} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+206.206.104.0 206.206.104.255 {3469633536 3469633791 {中国–香港 IPXO} {HK Hong Kong Hong Kong Hong Kong} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
+222.167.32.0 222.167.35.255 {3735494656 3735495679 {中国–香港  CZ88.NET} {SG Singapore Singapore Singapore} {HK Hong Kong AS Asia AS13335 Cloudflare, Inc. cloudflare.com}   }
